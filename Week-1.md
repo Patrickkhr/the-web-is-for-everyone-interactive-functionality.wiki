@@ -13,11 +13,11 @@ Het is de bedoeling om een website te maken waar de eindgebruikers in staat zijn
 
 <img width="1036" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/f1ba443e-496d-40e1-90e6-0e675a0db36d">
 
-Wireflow
+## Wireflow
 
 <img width="825" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/a410d077-c42a-4a2b-a2cb-f6357cd708ea">
 
-UML Diagram & Button States
+## UML Diagram & Button States
 
 <img width="903" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/7f0f6cb9-73d4-473b-83d9-7caee082111e">
 
