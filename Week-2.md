@@ -13,6 +13,50 @@
 
 # Bouwen ⚒
 
+Ik ben bezig geweest met het maken van een like interactie waarbij je een playlist kan liken. Als je een playlist liked word hij automatisch toegevoegd aan de playlist "liked playlists".
+``` JS
+
+// Maak een POST route voor het verwerken van like/unlike acties
+
+let likes = {}
+
+app.post('/:playlistId/like-or-unlike', function(request, response) {
+    const playlistId = Number(request.params.playlistId);
+    const action = request.body.action; // Retrieve the value of the 'actie' parameter from the form
+  console.log(action, playlistId)
+    // Implement the logic to handle liking or unliking the playlist
+    if (action === 'liked') {
+      // Handle 'like' action
+      likes[playlistId] = true
+  
+    } else if (action === 'unliked') {
+      likes[playlistId] = false
+  
+    } 
+    response.redirect(303, '/lessons')
+    })
+
+```
+
+
+Ook heb ik de pagina all stories toegevoegd waarbij je elke story kan zien en kan zoeken naar verschillende stories. Ook kan je filters toepassen op je zoekactie.
+``` js
+
+app.get('/all-stories', function(request, response) {
+  Promise.all([
+  fetchJson('https://fdnd-agency.directus.app/items/tm_story'),
+  fetchJson('https://fdnd-agency.directus.app/items/tm_language')]).then(([storyData, languageData]) => {
+    response.render('all-stories', {
+      stories: storyData.data,
+      language: languageData.data
+    })
+  });
+})
+
+```
+![image](https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/9ff5621e-dc2e-4a6a-9b01-d74855915788)
+
+
 # Integreren ✈️
 
 # Testen ✅
