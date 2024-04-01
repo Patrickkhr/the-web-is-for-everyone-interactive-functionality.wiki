@@ -23,3 +23,46 @@ Het is de bedoeling om een website te maken waar de eindgebruikers in staat zijn
 
 
 # Bouwen ⚒
+
+Ik heb de story slider deze week gemaakt nu ga ik verder met het maken van de like button en interactie, in het begin moest ik een opstart komen en was het vooral debuggen en opzoeken maar uiteindelijk is het me gelukt om de slider goed werkend te krijgen.
+
+``` js
+
+const prevButton = document.querySelector("#prevBtn");
+const nextButton = document.querySelector("#nextBtn");
+const carrousel = document.querySelector(".Carrousel");
+const padding = 2 * parseFloat(getComputedStyle(carrousel).paddingInline); // Haal de padding op en zet het om het naar een nummer
+const slideWidth = carrousel.offsetWidth - padding; // Pas de breedte van de slide aan om de padding mee te nemen
+
+prevButton.addEventListener('click', function() {
+    carrousel.scrollBy({
+        left: -slideWidth, // Scroll terug met één slide breedte
+        behavior: 'smooth'
+    });
+});
+
+nextButton.addEventListener('click', function() {
+    carrousel.scrollBy({
+        left: slideWidth, // Scroll vooruit met één slide breedte
+        behavior: 'smooth'
+    });
+});
+
+
+```
+
+``` css
+
+main.lessons section:nth-of-type(3) ul {
+  list-style-type: none;
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0.5em;
+  overflow-x: auto;
+}
+
+```
+
+![image](https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/dc0b5f0a-5318-40e3-a670-ced45af3a237)
+
