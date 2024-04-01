@@ -1,4 +1,4 @@
-# 1. Analyseren 🕵🏻
+# Analyseren 🕵🏻
 
 ## HTML
 <img width="1247" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/aa55bac7-251a-4d3a-8476-5f22e69009a8">
@@ -11,12 +11,8 @@
 
 <img width="1120" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/b50db794-cbe1-418d-92af-6337cac9ee49">
 
+# Bouwen ⚒
 
+# Integreren ✈️
 
-# 2. Ontwerpen 🎨
-
-# 3. Bouwen ⚒
-
-# 4. Integreren ✈️
-
-# 5. Testen ✅
+# Testen ✅
