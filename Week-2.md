@@ -54,9 +54,33 @@ app.get('/all-stories', function(request, response) {
 })
 
 ```
+
+Ook heb ik de stories toegevoegd als partial zodat ik het makkelijker kan toevoegen ook is mijn code hierdoor overzichtelijker en makkelijker te lezen.
+
+``` ejs
+
+<section>
+  <%- include('./partials/stories') %>
+</section>
+
+```
+
 ![image](https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/9ff5621e-dc2e-4a6a-9b01-d74855915788)
 
 
 # Integreren ✈️
 
+Live zetten
+Als ik de website live ga zetten gebruik ik Render en deze stappen door loop ik om de website live te zetten:
+
+Op de Render website:
+* Klik op new +;
+* Kies Web Service;
+* Build endeploy from vanuit je Git repository;
+* Connect je repository;
+* Volg de aangegeven stappen;
+* Deploy je website en ga live;
+
 # Testen ✅
+
+![image](https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/c03ee50e-825c-423d-8876-b74b411b4eb1)
