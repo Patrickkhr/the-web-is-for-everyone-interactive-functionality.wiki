@@ -1,9 +1,5 @@
-# 1. Analyseren 🕵🏻
+# Bouwen ⚒
 
-# 2. Ontwerpen 🎨
+# Integreren ✈️
 
-# 3. Bouwen ⚒
-
-# 4. Integreren ✈️
-
-# 5. Testen ✅
+# Testen ✅
