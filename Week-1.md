@@ -20,7 +20,7 @@ Het is de bedoeling om een website te maken waar de eindgebruikers in staat zijn
 
 ## UML Diagram & Button States
 
-Een UML diagram is een manier om systemen en software te visualiseren met behulp van Unified Modeling Language (UML). Ik heb voor dit project meerdere UML-diagrammen gemaakt om een beter inzicht te krijgen over hoe het ik project kon gaan maken. Door het maken van deze diagrammen had ik een goed beeld over hoe de opdracht kon gaan maken en kon ik daardoor sneller aan de slag. Hierdoor liep ik tegen minder problemen aan en ben ik uiteindelijk tot een goed resultaat gekomen.
+Een UML diagram is een manier om systemen en software te visualiseren met behulp van Unified Modeling Language (UML). Ik heb voor dit project meerdere UML-diagrammen gemaakt om een beter inzicht te krijgen over hoe het ik project kon gaan maken. Door het maken van deze diagrammen had ik een goed beeld over hoe ik de opdracht kon gaan maken en kon ik daardoor sneller aan de slag. Hierdoor liep ik tegen minder problemen aan en ben ik uiteindelijk tot een goed resultaat gekomen.
 
 <img width="531" alt="image" src="https://github.com/Patrickkhr/server-side-rendering-server-side-website/assets/143999685/20d8ef2c-b1fe-470b-9b97-58def9c52be8">
 
