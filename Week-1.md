@@ -11,6 +11,7 @@ Het is de bedoeling om een website te maken waar de eindgebruikers in staat zijn
 
 # Ontwerpen 🎨
 
+
 <img width="1036" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/f1ba443e-496d-40e1-90e6-0e675a0db36d">
 
 ## Wireflow
@@ -18,6 +19,10 @@ Het is de bedoeling om een website te maken waar de eindgebruikers in staat zijn
 <img width="825" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/a410d077-c42a-4a2b-a2cb-f6357cd708ea">
 
 ## UML Diagram & Button States
+
+Een UML diagram is een manier om systemen en software te visualiseren met behulp van Unified Modeling Language (UML). Ik heb voor dit project meerdere UML-diagrammen gemaakt om een beter inzicht te krijgen over hoe het ik project kon gaan maken. Door het maken van deze diagrammen had ik een goed beeld over hoe de opdracht kon gaan maken en kon ik daardoor sneller aan de slag. Hierdoor liep ik tegen minder problemen aan en ben ik uiteindelijk tot een goed resultaat gekomen.
+
+<img width="531" alt="image" src="https://github.com/Patrickkhr/server-side-rendering-server-side-website/assets/143999685/20d8ef2c-b1fe-470b-9b97-58def9c52be8">
 
 <img width="903" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/7f0f6cb9-73d4-473b-83d9-7caee082111e">
 
