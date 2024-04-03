@@ -13,7 +13,10 @@
 
 # Bouwen ⚒
 
+## Like interactie
+
 Ik ben bezig geweest met het maken van een like interactie waarbij je een playlist kan liken. Als je een playlist liked word hij automatisch toegevoegd aan de playlist "liked playlists".
+
 ``` JS
 
 // Maak een POST route voor het verwerken van like/unlike acties
@@ -38,6 +41,39 @@ app.post('/:playlistId/like-or-unlike', function(request, response) {
 
 ```
 
+Bij de like button maak ik gebruik van een if statement met de if statement check ik of de playlist geliked is, als de playlist geliked is dan laat hij de liked button zien als dat niet zo is dan word de unliked button weergegeven.
+
+``` ejs
+
+<form method="POST" action="/<%=playlistItem.id %>/like-or-unlike">
+  <% if (!likes[playlistItem.id]) { %> 
+    <button type="submit" name="action" value="liked">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <title>Like</title>
+        <path d="M11.6536 7.15238C11.8471 7.33832 12.1529 7.33832 12.3464 7.15238C13.1829 6.34871 14.326 5.75 15.6 5.75C18.1489 5.75 20.25 
+        7.64769 20.25 10.0298C20.25 11.7261 19.4577 13.1809 18.348 14.428C17.2397 15.6736 15.7972 16.7316 14.4588 17.6376L12.1401 
+        19.207C12.0555 19.2643 11.9445 19.2643 11.8599 19.207L9.54125 17.6376C8.20278 16.7316 6.76035 15.6736 5.65201 14.428C4.54225 13.1809 
+        3.75 11.7261 3.75 10.0298C3.75 7.64769 5.85106 5.75 8.4 5.75C9.67403 5.75 10.8171 6.34871 11.6536 7.15238Z" stroke="#C4C4C4" stroke- 
+        linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  <% } else { %>
+    <button type="submit" name="action" value="unliked">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <title>Unlike</title>
+        <path d="M8.4 5.25C5.61914 5.25 3.25 7.3293 3.25 10.0298C3.25 11.8927 4.12235 13.4612 5.27849 14.7604C6.43066 16.0552 
+        7.91714 17.142 9.26097 18.0516L11.5796 19.6211C11.8335 19.793 12.1665 19.793 12.4204 19.6211L14.739 18.0516C16.0829 
+        17.142 17.5693 16.0552 18.7215 14.7604C19.8777 13.4612 20.75 11.8927 20.75 10.0298C20.75 7.3293 18.3809 5.25 15.6 
+        5.25C14.1665 5.25 12.9052 5.92214 12 6.79183C11.0948 5.92214 9.83347 5.25 8.4 5.25Z" fill="#F33232"/>
+      </svg>
+    </button>
+  <% } %>
+</form>
+
+```
+
+
+## All stories 
 
 Ook heb ik de pagina all stories toegevoegd waarbij je elke story kan zien en kan zoeken naar verschillende stories. Ook kan je filters toepassen op je zoekactie.
 ``` js
