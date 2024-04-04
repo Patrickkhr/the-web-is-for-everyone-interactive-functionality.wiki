@@ -1,11 +1,11 @@
 # Analyseren 🕵🏻
 
-## HTML
+### HTML
 <img width="1247" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/aa55bac7-251a-4d3a-8476-5f22e69009a8">
 
 <img width="1112" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/690f3373-fef1-4a1c-b333-60f50e401686">
 
-## CSS
+### CSS
 
 <img width="1118" alt="image" src="https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/96883869-ec14-4f2d-84e8-c0d03a41d52c">
 
@@ -17,7 +17,7 @@
 
 Ik ben bezig geweest met het maken van een like interactie waarbij je een playlist kan liken. Als je een playlist liked word hij automatisch toegevoegd aan de sectie "liked playlists".
   
-Voor het maken van de post maak ik eerst een object aan waarin de liked playlists worden opgeslagen. Daarna Haal ik de playlistId op en wordt de playlistID omgezet naar een nummer, met action haal ik de actie liken of niet liken op die door het formulier wordt gestuurd. Dan check ik of de playlist geliked is of niet, als de playlist geliked is wordt de status van de playlist true en word de playlist toegevoegd aan het "likes" object en daarna wordt de gebruiker terug gestuurd naar /lessons als de playlist is geliked.
+Voor het maken van de post maak ik eerst een object aan waarin de liked playlists worden opgeslagen. Daarna Haal ik de playlistId op en wordt de playlistID omgezet naar een nummer, met action haal ik de actie liken of niet liken op die door het formulier wordt gestuurd. Dan check ik of de playlist geliked is of niet, als de playlist geliked is wordt de status van de playlist true en word de playlist toegevoegd aan het "likes" object en daarna wordt de gebruiker terug gestuurd naar /lessons als de playlist is geliked of geunliked.
 
 ``` JS
 
