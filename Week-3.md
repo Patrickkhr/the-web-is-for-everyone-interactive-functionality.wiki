@@ -87,6 +87,17 @@ main.lessons section:nth-of-type(3) ul {
 
 # Integreren ✈️
 
+Live zetten
+Ik heb mijn website live gezet met behulp van render:
+
+Op de Render website:
+* Klik op new +;
+* Kies Web Service;
+* Build endeploy from vanuit je Git repository;
+* Connect je repository;
+* Volg de aangegeven stappen;
+* Deploy je website en ga live;
+
 # Testen ✅
 
  ## Usertest
