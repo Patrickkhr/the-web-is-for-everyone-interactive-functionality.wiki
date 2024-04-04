@@ -74,6 +74,9 @@ Bij de like button maak ik gebruik van een if statement met de if statement chec
 
 ```
 
+![image](https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/f29b3c03-c147-4cf9-bea9-0ed051032026)
+
+
 
 ## All stories 
 
