@@ -15,7 +15,9 @@
 
 ## Like interactie
 
-Ik ben bezig geweest met het maken van een like interactie waarbij je een playlist kan liken. Als je een playlist liked word hij automatisch toegevoegd aan de playlist "liked playlists".
+Ik ben bezig geweest met het maken van een like interactie waarbij je een playlist kan liken. Als je een playlist liked word hij automatisch toegevoegd aan de sectie "liked playlists".
+  
+Voor het maken van de post maak ik eerst een object aan waarin de liked playlists worden opgeslagen. Daarna Haal ik de playlistId op en wordt de playlistID omgezet naar een nummer, met action haal ik de actie liken of niet liken op die door het formulier wordt gestuurd. Dan check ik of de playlist geliked is of niet, als de playlist geliked is wordt de status van de playlist true en word de playlist toegevoegd aan het "likes" object en daarna wordt de gebruiker terug gestuurd naar /lessons als de playlist is geliked.
 
 ``` JS
 
@@ -41,7 +43,7 @@ app.post('/:playlistId/like-or-unlike', function(request, response) {
 
 ```
 
-Bij de like button maak ik gebruik van een if statement met de if statement check ik of de playlist geliked is, als de playlist geliked is dan laat hij de liked button zien als dat niet zo is dan word de unliked button weergegeven.
+Bij de like button maak ik gebruik van een if statement met de if statement check ik of de playlist geliked is, als de playlist geliked is dan word de liked button weergegeven als dat niet zo is dan word de unliked button weergegeven.
 
 ``` ejs
 
