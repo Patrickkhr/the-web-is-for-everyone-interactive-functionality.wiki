@@ -110,5 +110,16 @@ main.lessons section:nth-of-type(3) ul {
 Tijdens het testen was het voor de gebruiker duidelijk dat hij nu bij het hoofdstuk "listening" was en dat hij kon swipen naar het volgende hoofdstuk omdat het volgende hoofdstuk al een stukje zichtbaar was. Ook was het duidelijk voor de gebruiker om alle stories te bekijken, ik kreeg wel als feedback dat de tekst knop wel aan de kleine kant was. 
 De gebruiker had geen moeite met een playlist toevoegen aan zijn favorieten en vond het erg duidelijk.
 
+## Browsers & Devices testen
+
+Op welke browsers/devices heb ik getest?  
+Ik heb getest op een samsung telefoon, iphone, ipod, op oudere web browsers en op chrome en safari.
+
+Welke verschillen heb ik ontdekt?   
+Ik heb gemerkt dat op oudere browsers het slechter werkt omdat minder dingen worden ondersteunt. Bij de stories slider/carrousel werken de knoppen niet omdat de javascript niet werkt en kan je dan alleen tussen slides swipen. Voorderest was alles wel nog bruikbaar omdat ik het goed in de 3 lagen had gebouwd.
+
  ## HTML Validator
+
+![image](https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/b9f3767c-1ee8-4e60-a226-692b04210787)
+
 
