@@ -133,4 +133,58 @@ Ik heb gemerkt dat op oudere browsers het slechter werkt omdat minder dingen wor
 
 ![image](https://github.com/Patrickkhr/the-web-is-for-everyone-interactive-functionality/assets/143999685/b9f3767c-1ee8-4e60-a226-692b04210787)
 
+## Zelftest lerend vermogen
+
+1. Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt. 2pt.
+
+2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt. 2pt.
+
+3. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js. 2pt.
+
+4. Ik kan met commando’s in de terminal een Node.js project stoppen en starten. 2pt.
+
+5. Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen. 2pt
+
+6. Ik heb een strategie voor debuggen inNode.js. 1pt
+
+7. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen. 1pt.
+
+8. Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken. 1pt.
+
+9. Ik weet wat request en response argumenten zijn in een functie voor het laden van data 1pt.
+
+10. Ik heb gebruik gemaakt van een request parameter om specifieke data te laden. 2pt.
+
+11. Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file. 2pt.
+
+12. Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken. 1pt.
+
+13. Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina. 1pt.
+
+14. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file. 2pt.
+
+15. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een EJS file om HTML te renderen. 2pt.
+
+16. Ik kan in EJS een controle maken waarmee de avatar niet getoond wordt als deze niet in [whois.fdnd.nl](http://whois.fdnd.nl/) is ingevuld. 2pt.
+
+17. Ik heb een strategie voor debuggen in EJS. 1pt.
+
+18. Ik kan data fetchen uit een REST API. 2pt.
+
+19. Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH. 1pt.
+
+20. Ik kan data uit een REST API filteren of sorteren. 1pt.
+
+21. Ik weet wat .then doet in de functie voor het laden van data. 1pt.
+
+22. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON. 2pt.
+
+23. Ik kan met een formulier data naar de server POST-en en gebruiken bij het renderen van een pagina. 1pt.
+
+24. Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina. 1pt.
+
+25. Ik kan formulier data die is ge-POST door middle van een PATCH HTTP_REQUEST opslaan in de REST API. 1pt.
+
+37/50 pts.
+
 
